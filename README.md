@@ -10,7 +10,7 @@
   <a href="https://biar.dev"><img src="https://img.shields.io/badge/Website-biar.dev-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/justbiar"><img src="https://img.shields.io/badge/X-@justbiar-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.youtube.com/@justbiar"><img src="https://img.shields.io/badge/YouTube-@justbiar-18181B?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://arfdao.com"><img src="https://img.shields.io/badge/Community-ArfDAO-18181B?style=flat-square&logo=ethereum&logoColor=white" alt="ArfDAO" /></a>
+  <a href="https://arfdao.dev"><img src="https://img.shields.io/badge/Community-ArfDAO-18181B?style=flat-square&logo=ethereum&logoColor=white" alt="ArfDAO" /></a>
   <a href="https://github.com/sponsors/justbiar"><img src="https://img.shields.io/badge/Sponsor-GitHub-18181B?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
 </p>
 
@@ -23,7 +23,7 @@
 - **Open-Source AI Tooling** — Building local-first developer apps and agent workflows, led by **[Clue](https://github.com/justbiar/clue)** (`npx @justbiar/clue`)
 - **Privacy & Cryptography** — Focused on **Fully Homomorphic Encryption (FHE)** and **Zero-Knowledge Proofs (ZKP)**
 - **AI Agents & Rails** — Exploring **MCP servers**, multi-agent orchestration, and non-custodial agentic payments (**x402**, **Monad**, **Sui**)
-- **Community** — Founder of **[ArfDAO](https://arfdao.com)**, an interdisciplinary builder community spanning Web3, AI, security, and game development
+- **Community** — Founder of **[ArfDAO](https://arfdao.dev)**, an interdisciplinary builder community spanning Web3, AI, security, and game development
 
 ---
 
@@ -55,7 +55,7 @@
 
 - **[X (@justbiar)](https://x.com/justbiar)** — Building and shipping daily with AI, agent experiments, and open-source drops
 - **[YouTube — Blockchain & Cryptography 101 (TR)](https://www.youtube.com/watch?v=W30Y-t_jFxY&list=PLRokCtRN-dXcGwfIWDBiBO9Jqs6U3Gc2Q)** — Introductory video series on blockchain and cryptography
-- **[ArfDAO](https://arfdao.com)** — Interdisciplinary technology & Web3 builder community
+- **[ArfDAO](https://arfdao.dev)** — Interdisciplinary technology & Web3 builder community
 - **[biar.dev](https://biar.dev)** — Portfolio, projects, and writing
 - **[GitHub Sponsors](https://github.com/sponsors/justbiar)** — Support my open-source work
 
