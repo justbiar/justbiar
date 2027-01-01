@@ -33,8 +33,6 @@
 | :--- | :--- | :--- |
 | **[Clue](https://github.com/justbiar/clue)** | `Open Source` `AI Agents` `Zero Deps` | Live map of the Markdown rules, skills, and MCP servers your Claude, Gemini, and Codex agents read — with multi-agent Swarm mode (`npx @justbiar/clue`) |
 | **[Arfhe Wallet](https://github.com/justbiar/Arfhe-Wallet-on-FHE)** | `FHE` `ZKP` `Privacy` | Privacy-first browser crypto wallet hiding amounts via FHE on EVM testnets and commitments + ZK on [Stellar](https://github.com/justbiar/arfhe-wallet-stellar) |
-| **[VizardPad](https://github.com/justbiar/vizardpad)** | `Monad` `AI Agents` `x402` | Browser scenario launchpad for MonadBFT consensus testing with DeFi what-ifs & agent payments |
-| **[Mona Visa](https://github.com/justbiar/monavisa)** | `Monad` `Payments` | Non-custodial subscriptions, entitlements, and agent payments on Monad |
 | **[SuiBasecamp](https://github.com/justbiar/suibasecamp)** | `Sui` `TOKEN2049` `AI Agents` | Local Sui AI agent with isolated wallet keys, SuiNS identity, and persistent Walrus Memory — built & used live for my **Sui Basecamp @ TOKEN2049** session |
 | **[BlockHound](https://github.com/justbiar/blockhound)** | `BNB Chain` `Agent` | Local open-source agent terminal for sniffing new mints from the first block |
 | **[biar-edit](https://github.com/justbiar/biar-edit)** | `Python` `MCP` `macOS` | Local video editor for shorts & talking-head videos with an MCP server for AI agents |
