@@ -215,9 +215,7 @@ function renderHero(mode) {
       @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       .hdot { animation: shimmer 3.4s ease-in-out infinite; }
       @keyframes shimmer { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
-      .ping { transform-box: fill-box; transform-origin: center; animation: ping 2.6s ease-out infinite; }
-      @keyframes ping { 0% { transform: scale(1); opacity: 0.55; } 100% { transform: scale(2.4); opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { .wbar, .dial, .hdot, .ping { animation: none !important; } }
+      @media (prefers-reduced-motion: reduce) { .wbar, .dial, .hdot { animation: none !important; } }
     </style>
     <linearGradient id="${gradId}" x1="42" y1="0" x2="546" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F59E0B"/>
@@ -234,19 +232,13 @@ function renderHero(mode) {
   <rect x="0.5" y="0.5" width="839" height="215" rx="20" fill="${p.outerBg}" stroke="${p.outerBorder}"/>
   <rect x="12" y="12" width="816" height="192" rx="14" fill="${p.cardBg}" stroke="${p.cardBorder}" filter="url(#cardShadow-${mode})"/>
 
-  <!-- Status pill -->
-  <rect x="42" y="34" width="292" height="24" rx="12" fill="${p.pillBg}" stroke="${p.pillBorder}"/>
-  <circle class="ping" cx="56" cy="46" r="3.5" fill="${p.liveDot}"/>
-  <circle cx="56" cy="46" r="3.5" fill="${p.liveDot}"/>
-  <text x="67" y="50" fill="${p.pillText}" font-family="${FONT}" font-size="10.2" font-weight="600" letter-spacing="0.06em">OPEN SOURCE · AI AGENTS · CRYPTOGRAPHY</text>
-
   <!-- Heading & subtitle -->
-  <text x="42" y="96" fill="${p.title}" font-family="${FONT}" font-size="31" font-weight="700" letter-spacing="-0.03em">Hi, I&apos;m Biar</text>
-  <text x="42" y="124" fill="${p.body}" font-family="${FONT}" font-size="13.8" font-weight="400">Founder of ArfDAO — building local-first open-source AI agent tools,</text>
-  <text x="42" y="145" fill="${p.body}" font-family="${FONT}" font-size="13.8" font-weight="400">privacy-first crypto infrastructure (FHE / ZKP), and MCP servers.</text>
+  <text x="42" y="76" fill="${p.title}" font-family="${FONT}" font-size="31" font-weight="700" letter-spacing="-0.03em">Hi, I&apos;m Biar</text>
+  <text x="42" y="106" fill="${p.body}" font-family="${FONT}" font-size="13.8" font-weight="400">Founder of ArfDAO — building local-first open-source AI agent tools,</text>
+  <text x="42" y="128" fill="${p.body}" font-family="${FONT}" font-size="13.8" font-weight="400">privacy-first crypto infrastructure (FHE / ZKP), and MCP servers.</text>
 
   <!-- Bottom spectrum waveform -->
-  ${spectrumBars(42, 184, 52, 9.7, 22, gradId)}
+  ${spectrumBars(42, 176, 52, 9.7, 22, gradId)}
 
   <!-- Right radial dial + halftone dotted sphere -->
   <circle cx="702" cy="108" r="76" stroke="${p.ring}" stroke-width="1"/>
