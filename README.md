@@ -10,7 +10,7 @@
   <a href="https://biar.dev"><img src="https://img.shields.io/badge/Website-biar.dev-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/justbiar"><img src="https://img.shields.io/badge/X-@justbiar-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.youtube.com/@justbiar"><img src="https://img.shields.io/badge/YouTube-@justbiar-18181B?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://arfdao.dev"><img src="https://img.shields.io/badge/Community-ArfDAO-18181B?style=flat-square&logo=ethereum&logoColor=white" alt="ArfDAO" /></a>
+  <a href="https://arfdao.dev"><img src="https://img.shields.io/badge/Community-ArfDAO-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTMgMmgxMHYyLjJINi40TDEwLjYgOGwtNC4yIDMuOEgxM1YxNEgzdi0xLjdMNy44IDggMyAzLjdWMnoiLz48L3N2Zz4%3D" alt="ArfDAO" /></a>
   <a href="https://github.com/sponsors/justbiar"><img src="https://img.shields.io/badge/Sponsor-GitHub-18181B?style=flat-square&logo=githubsponsors&logoColor=EA4AAA" alt="Sponsor" /></a>
 </p>
 
