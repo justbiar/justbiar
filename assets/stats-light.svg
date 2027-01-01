@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" fill="none" role="img" aria-label="GitHub Overview and Top Languages for justbiar">
+  <defs>
+    <style>
+      .wbar { transform-box: fill-box; transform-origin: 50% 100%; animation: wave 2.6s ease-in-out infinite; }
+      @keyframes wave { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1.18); } }
+      .spark { animation: glow 3.2s ease-in-out infinite; }
+      @keyframes glow { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .wbar, .spark { animation: none !important; } }
+    </style>
+    <clipPath id="langClip-light">
+      <rect x="450" y="74" width="356" height="12" rx="6"/>
+    </clipPath>
+    <linearGradient id="statsWave-light" x1="450" y1="0" x2="806" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="35%" stop-color="#EC4899"/>
+      <stop offset="70%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <filter id="statsShadow-light" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.04"/>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="229" rx="20" fill="#F7F7F8" stroke="#E5E7EB"/>
+
+  <!-- Left card: GitHub Overview -->
+  <rect x="12" y="12" width="400" height="206" rx="14" fill="#FFFFFF" stroke="#E8E8ED" filter="url(#statsShadow-light)"/>
+  <rect x="34" y="30" width="26" height="26" rx="7" fill="#111111"/>
+  <g class="spark">
+    <path d="M41.5 47.5L45 44L47.5 46.5L52.5 41.5" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52.5" cy="41.5" r="1.4" fill="#FFFFFF"/>
+  </g>
+  <text x="69" y="48" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">GitHub Overview</text>
+  <rect x="310" y="32" width="68" height="22" rx="11" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <text x="344" y="47" text-anchor="middle" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">@justbiar</text>
+
+  <rect x="34" y="72" width="167" height="52" rx="10" fill="#F7F7F8" stroke="#ECECF1"/>
+  <text x="48" y="93" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Stars</text>
+  <text x="48" y="114" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.02em">53</text>
+  <rect x="211" y="72" width="167" height="52" rx="10" fill="#F7F7F8" stroke="#ECECF1"/>
+  <text x="225" y="93" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Commits (1Y)</text>
+  <text x="225" y="114" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.02em">975</text>
+  <rect x="34" y="134" width="167" height="52" rx="10" fill="#F7F7F8" stroke="#ECECF1"/>
+  <text x="48" y="155" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Pull Requests</text>
+  <text x="48" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.02em">48</text>
+  <rect x="211" y="134" width="167" height="52" rx="10" fill="#F7F7F8" stroke="#ECECF1"/>
+  <text x="225" y="155" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public Repos</text>
+  <text x="225" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.02em">36</text>
+
+  <text x="34" y="203" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5">Auto-updated daily · zero external widgets</text>
+
+  <!-- Right card: Top Languages -->
+  <rect x="428" y="12" width="400" height="206" rx="14" fill="#FFFFFF" stroke="#E8E8ED" filter="url(#statsShadow-light)"/>
+  <text x="450" y="48" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.01em">Top Languages</text>
+  <rect x="688" y="32" width="118" height="22" rx="11" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <text x="747" y="47" text-anchor="middle" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500">Across public repos</text>
+
+  <rect x="450" y="74" width="356" height="12" rx="6" fill="#ECECF1"/>
+  <g clip-path="url(#langClip-light)">
+    <rect x="450.0" y="74" width="126.8" height="12" fill="#111111"/>
+    <rect x="578.8" y="74" width="85.5" height="12" fill="#EC4899"/>
+    <rect x="666.3" y="74" width="74.7" height="12" fill="#8B5CF6"/>
+    <rect x="743.0" y="74" width="49.8" height="12" fill="#3B82F6"/>
+    <rect x="794.8" y="74" width="11.2" height="12" fill="#F59E0B"/>
+  </g>
+  <rect class="wbar" x="450.0" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.55" style="animation-delay:0.00s"/>
+      <rect class="wbar" x="458.2" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.58" style="animation-delay:-0.09s"/>
+      <rect class="wbar" x="466.4" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.61" style="animation-delay:-0.17s"/>
+      <rect class="wbar" x="474.6" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.64" style="animation-delay:-0.26s"/>
+      <rect class="wbar" x="482.8" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.67" style="animation-delay:-0.34s"/>
+      <rect class="wbar" x="491.0" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.69" style="animation-delay:-0.43s"/>
+      <rect class="wbar" x="499.2" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.72" style="animation-delay:-0.51s"/>
+      <rect class="wbar" x="507.4" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.75" style="animation-delay:-0.60s"/>
+      <rect class="wbar" x="515.6" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.77" style="animation-delay:-0.68s"/>
+      <rect class="wbar" x="523.8" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.79" style="animation-delay:-0.77s"/>
+      <rect class="wbar" x="532.0" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.82" style="animation-delay:-0.85s"/>
+      <rect class="wbar" x="540.2" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.84" style="animation-delay:-0.94s"/>
+      <rect class="wbar" x="548.4" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.86" style="animation-delay:-1.02s"/>
+      <rect class="wbar" x="556.6" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.88" style="animation-delay:-1.10s"/>
+      <rect class="wbar" x="564.8" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.89" style="animation-delay:-1.19s"/>
+      <rect class="wbar" x="573.0" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.91" style="animation-delay:-1.28s"/>
+      <rect class="wbar" x="581.2" y="94" width="2.4" height="5" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.92" style="animation-delay:-1.36s"/>
+      <rect class="wbar" x="589.4" y="93" width="2.4" height="6" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.93" style="animation-delay:-1.45s"/>
+      <rect class="wbar" x="597.6" y="92" width="2.4" height="7" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.94" style="animation-delay:-1.53s"/>
+      <rect class="wbar" x="605.8" y="92" width="2.4" height="7" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.94" style="animation-delay:-1.62s"/>
+      <rect class="wbar" x="614.0" y="91" width="2.4" height="8" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.95" style="animation-delay:-1.70s"/>
+      <rect class="wbar" x="622.2" y="91" width="2.4" height="8" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.95" style="animation-delay:-1.79s"/>
+      <rect class="wbar" x="630.4" y="91" width="2.4" height="8" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.95" style="animation-delay:-1.87s"/>
+      <rect class="wbar" x="638.6" y="91" width="2.4" height="8" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.95" style="animation-delay:-1.96s"/>
+      <rect class="wbar" x="646.8" y="92" width="2.4" height="7" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.94" style="animation-delay:-2.04s"/>
+      <rect class="wbar" x="655.0" y="92" width="2.4" height="7" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.94" style="animation-delay:-2.13s"/>
+      <rect class="wbar" x="663.2" y="93" width="2.4" height="6" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.93" style="animation-delay:-2.21s"/>
+      <rect class="wbar" x="671.4" y="94" width="2.4" height="5" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.92" style="animation-delay:-2.30s"/>
+      <rect class="wbar" x="679.6" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.91" style="animation-delay:-2.38s"/>
+      <rect class="wbar" x="687.8" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.89" style="animation-delay:-2.47s"/>
+      <rect class="wbar" x="696.0" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.88" style="animation-delay:-2.55s"/>
+      <rect class="wbar" x="704.2" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.86" style="animation-delay:-2.64s"/>
+      <rect class="wbar" x="712.4" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.84" style="animation-delay:-2.72s"/>
+      <rect class="wbar" x="720.6" y="94" width="2.4" height="5" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.82" style="animation-delay:-2.81s"/>
+      <rect class="wbar" x="728.8" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.79" style="animation-delay:-2.89s"/>
+      <rect class="wbar" x="737.0" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.77" style="animation-delay:-2.98s"/>
+      <rect class="wbar" x="745.2" y="95" width="2.4" height="4" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.75" style="animation-delay:-3.06s"/>
+      <rect class="wbar" x="753.4" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.72" style="animation-delay:-3.15s"/>
+      <rect class="wbar" x="761.6" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.69" style="animation-delay:-3.23s"/>
+      <rect class="wbar" x="769.8" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.67" style="animation-delay:-3.32s"/>
+      <rect class="wbar" x="778.0" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.64" style="animation-delay:-3.40s"/>
+      <rect class="wbar" x="786.2" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.61" style="animation-delay:-3.49s"/>
+      <rect class="wbar" x="794.4" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.58" style="animation-delay:-3.57s"/>
+      <rect class="wbar" x="802.6" y="96" width="2.4" height="3" rx="1.2" fill="url(#statsWave-light)" fill-opacity="0.55" style="animation-delay:-3.66s"/>
+
+  <rect x="450" y="127" width="172" height="1" fill="#ECECF1" fill-opacity="0.7"/>
+  <circle cx="455" cy="116" r="4.2" fill="#111111"/>
+  <text x="467" y="120" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+  <text x="622" y="120" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">36.3%</text>
+  <rect x="634" y="127" width="172" height="1" fill="#ECECF1" fill-opacity="0.7"/>
+  <circle cx="639" cy="116" r="4.2" fill="#EC4899"/>
+  <text x="651" y="120" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+  <text x="806" y="120" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">24.6%</text>
+  <rect x="450" y="155" width="172" height="1" fill="#ECECF1" fill-opacity="0.7"/>
+  <circle cx="455" cy="144" r="4.2" fill="#8B5CF6"/>
+  <text x="467" y="148" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Solidity</text>
+  <text x="622" y="148" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">21.5%</text>
+  <rect x="634" y="155" width="172" height="1" fill="#ECECF1" fill-opacity="0.7"/>
+  <circle cx="639" cy="144" r="4.2" fill="#3B82F6"/>
+  <text x="651" y="148" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">HTML</text>
+  <text x="806" y="148" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">14.5%</text>
+  <rect x="450" y="183" width="356" height="1" fill="#ECECF1" fill-opacity="0.7"/>
+  <circle cx="455" cy="172" r="4.2" fill="#F59E0B"/>
+  <text x="467" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">CSS</text>
+  <text x="806" y="176" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">3.1%</text>
+
+  <text x="450" y="203" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5">25 followers · 36 public repos</text>
+</svg>
